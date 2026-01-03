@@ -76,6 +76,7 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+/*
 // Contact form handling
 const contactForm = document.getElementById('contactForm');
 
@@ -109,6 +110,7 @@ ${message}`;
   // Reset form
   contactForm.reset();
 });
+*/
 
 // Intersection Observer for animations
 const observerOptions = {
@@ -181,7 +183,7 @@ function prevImage() {
         const vw = window.innerWidth;
         const contentWidth = track.scrollWidth / 2; // ancho de una copia
         // speed en segundos = base * factor
-        const base = 0.03; // ajuste fino: menor = más rápido
+        const base = 0.01; // ajuste fino: menor = más rápido
         const seconds = Math.max(8, Math.ceil(contentWidth * base));
         track.style.animationDuration = seconds + 's';
     }
